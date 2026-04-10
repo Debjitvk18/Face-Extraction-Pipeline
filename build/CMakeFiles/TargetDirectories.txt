@@ -1,0 +1,3 @@
+D:/MY ALL PROJECTS/WOBOT TASK/build/CMakeFiles/face_cropper.dir
+D:/MY ALL PROJECTS/WOBOT TASK/build/CMakeFiles/edit_cache.dir
+D:/MY ALL PROJECTS/WOBOT TASK/build/CMakeFiles/rebuild_cache.dir
